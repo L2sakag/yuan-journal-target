@@ -7,17 +7,20 @@
       "name": "LIFULL HOME'S",
       "url": "https://www.homes.co.jp/archive/b-29244695/",
       "mode": "reliable",
-      "status": "no_vacancy",
-      "signature": "a3718b270a96bd85855a",
+      "status": "potential_vacancy",
+      "signature": "117e5712be97c3c17bb2",
       "facts": {
-        "amounts_yen": [],
+        "amounts_yen": [
+          "12,000"
+        ],
         "amounts_man_yen": [
           "9.3",
           "9.4",
-          "10.7",
+          "10",
           "10.8"
         ],
         "floors": [
+          "8",
           "10",
           "11",
           "12"
@@ -31,19 +34,16 @@
           "1K"
         ],
         "vacancy_counts": [
-          "0"
+          "1"
         ],
         "dates": [],
-        "negative_phrases": [
-          "募集中 0 件",
-          "募集中0件"
-        ],
-        "positive_pattern_count": 0
+        "negative_phrases": [],
+        "positive_pattern_count": 1
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
-      "last_success_at": "2026-11-20T00:33:52+00:00",
-      "last_checked_at": "2026-11-20T00:33:52+00:00",
-      "last_event_signature": null,
+      "last_success_at": "2026-11-24T00:33:07+00:00",
+      "last_checked_at": "2026-11-24T00:33:07+00:00",
+      "last_event_signature": "117e5712be97c3c17bb2",
       "error": null,
       "error_streak": 0
     },
@@ -77,8 +77,8 @@
         "positive_pattern_count": 0
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
-      "last_success_at": "2026-11-20T00:33:52+00:00",
-      "last_checked_at": "2026-11-20T00:33:52+00:00",
+      "last_success_at": "2026-11-24T00:33:07+00:00",
+      "last_checked_at": "2026-11-24T00:33:07+00:00",
       "last_event_signature": null,
       "error": null,
       "error_streak": 0
@@ -137,10 +137,10 @@
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
       "last_success_at": "2026-11-06T00:35:09+00:00",
-      "last_checked_at": "2026-11-20T00:33:52+00:00",
+      "last_checked_at": "2026-11-24T00:33:07+00:00",
       "last_event_signature": null,
       "error": "HTTP 429",
-      "error_streak": 4
+      "error_streak": 5
     },
     "royal_community": {
       "name": "Royal Community",
@@ -150,15 +150,15 @@
       "signature": "a3718b270a96bd85855a",
       "facts": {
         "amounts_yen": [
-          "129,000",
-          "136,000",
+          "88,000",
+          "130,000",
           "145,000",
-          "149,000",
-          "155,000",
-          "160,000",
+          "146,000",
+          "148,000",
           "167,000",
-          "197,000",
-          "200,200"
+          "182,000",
+          "190,000",
+          "199,000"
         ],
         "amounts_man_yen": [],
         "floors": [
@@ -176,8 +176,8 @@
         "positive_pattern_count": 1
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
-      "last_success_at": "2026-11-20T00:33:52+00:00",
-      "last_checked_at": "2026-11-20T00:33:52+00:00",
+      "last_success_at": "2026-11-24T00:33:07+00:00",
+      "last_checked_at": "2026-11-24T00:33:07+00:00",
       "last_event_signature": null,
       "error": null,
       "error_streak": 0
@@ -213,8 +213,8 @@
         "positive_pattern_count": 1
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
-      "last_success_at": "2026-11-20T00:33:52+00:00",
-      "last_checked_at": "2026-11-20T00:33:52+00:00",
+      "last_success_at": "2026-11-24T00:33:07+00:00",
+      "last_checked_at": "2026-11-24T00:33:07+00:00",
       "last_event_signature": null,
       "error": null,
       "error_streak": 0
@@ -224,8 +224,8 @@
       "url": "https://airdoor.jp/building/29924",
       "mode": "secondary",
       "error": "HTTP 403",
-      "error_streak": 26,
-      "last_checked_at": "2026-11-20T00:33:52+00:00"
+      "error_streak": 27,
+      "last_checked_at": "2026-11-24T00:33:07+00:00"
     }
   }
 }

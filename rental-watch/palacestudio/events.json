@@ -1,5 +1,44 @@
 [
   {
+    "occurred_at": "2026-11-24T09:33+09:00",
+    "type": "疑似有房",
+    "source": "LIFULL HOME'S",
+    "status": "potential_vacancy",
+    "summary": "可靠来源出现招租迹象，请尽快打开原页面并向中介核验。",
+    "url": "https://www.homes.co.jp/archive/b-29244695/",
+    "facts": {
+      "amounts_yen": [
+        "12,000"
+      ],
+      "amounts_man_yen": [
+        "9.3",
+        "9.4",
+        "10",
+        "10.8"
+      ],
+      "floors": [
+        "8",
+        "10",
+        "11",
+        "12"
+      ],
+      "areas_sqm": [
+        "20.4",
+        "20.47",
+        "20.49"
+      ],
+      "layouts": [
+        "1K"
+      ],
+      "vacancy_counts": [
+        "1"
+      ],
+      "dates": [],
+      "negative_phrases": [],
+      "positive_pattern_count": 1
+    }
+  },
+  {
     "occurred_at": "2026-11-17T09:36+09:00",
     "type": "来源异常",
     "source": "賃貸スモッカ",
