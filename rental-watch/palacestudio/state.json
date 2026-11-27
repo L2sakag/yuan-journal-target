@@ -41,8 +41,8 @@
         "positive_pattern_count": 1
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
-      "last_success_at": "2026-11-24T00:33:07+00:00",
-      "last_checked_at": "2026-11-24T00:33:07+00:00",
+      "last_success_at": "2026-11-27T00:35:49+00:00",
+      "last_checked_at": "2026-11-27T00:35:49+00:00",
       "last_event_signature": "117e5712be97c3c17bb2",
       "error": null,
       "error_streak": 0
@@ -77,8 +77,8 @@
         "positive_pattern_count": 0
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
-      "last_success_at": "2026-11-24T00:33:07+00:00",
-      "last_checked_at": "2026-11-24T00:33:07+00:00",
+      "last_success_at": "2026-11-27T00:35:49+00:00",
+      "last_checked_at": "2026-11-27T00:35:49+00:00",
       "last_event_signature": null,
       "error": null,
       "error_streak": 0
@@ -137,10 +137,10 @@
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
       "last_success_at": "2026-11-06T00:35:09+00:00",
-      "last_checked_at": "2026-11-24T00:33:07+00:00",
+      "last_checked_at": "2026-11-27T00:35:49+00:00",
       "last_event_signature": null,
       "error": "HTTP 429",
-      "error_streak": 5
+      "error_streak": 6
     },
     "royal_community": {
       "name": "Royal Community",
@@ -150,15 +150,15 @@
       "signature": "a3718b270a96bd85855a",
       "facts": {
         "amounts_yen": [
-          "88,000",
-          "130,000",
+          "122,000",
+          "139,000",
           "145,000",
-          "146,000",
-          "148,000",
-          "167,000",
+          "178,000",
           "182,000",
           "190,000",
-          "199,000"
+          "196,000",
+          "263,000",
+          "375,000"
         ],
         "amounts_man_yen": [],
         "floors": [
@@ -176,8 +176,8 @@
         "positive_pattern_count": 1
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
-      "last_success_at": "2026-11-24T00:33:07+00:00",
-      "last_checked_at": "2026-11-24T00:33:07+00:00",
+      "last_success_at": "2026-11-27T00:35:49+00:00",
+      "last_checked_at": "2026-11-27T00:35:49+00:00",
       "last_event_signature": null,
       "error": null,
       "error_streak": 0
@@ -213,8 +213,8 @@
         "positive_pattern_count": 1
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
-      "last_success_at": "2026-11-24T00:33:07+00:00",
-      "last_checked_at": "2026-11-24T00:33:07+00:00",
+      "last_success_at": "2026-11-27T00:35:49+00:00",
+      "last_checked_at": "2026-11-27T00:35:49+00:00",
       "last_event_signature": null,
       "error": null,
       "error_streak": 0
@@ -224,8 +224,8 @@
       "url": "https://airdoor.jp/building/29924",
       "mode": "secondary",
       "error": "HTTP 403",
-      "error_streak": 27,
-      "last_checked_at": "2026-11-24T00:33:07+00:00"
+      "error_streak": 28,
+      "last_checked_at": "2026-11-27T00:35:49+00:00"
     }
   }
 }
