@@ -1,5 +1,43 @@
 [
   {
+    "occurred_at": "2026-12-01T09:51+09:00",
+    "type": "疑似有房",
+    "source": "Bestex",
+    "status": "potential_vacancy",
+    "summary": "页面的空室、楼层或租金字段发生了实质变化，请核验是否为新房源。",
+    "url": "https://www.bestexnet.co.jp/rent/bukken_3246.html",
+    "facts": {
+      "amounts_yen": [],
+      "amounts_man_yen": [],
+      "floors": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "areas_sqm": [
+        "20.40",
+        "20.47",
+        "20.49",
+        "21.82"
+      ],
+      "layouts": [
+        "1K"
+      ],
+      "vacancy_counts": [],
+      "dates": [],
+      "negative_phrases": [],
+      "positive_pattern_count": 1
+    }
+  },
+  {
     "occurred_at": "2026-11-24T09:33+09:00",
     "type": "疑似有房",
     "source": "LIFULL HOME'S",

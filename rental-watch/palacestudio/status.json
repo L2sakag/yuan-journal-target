@@ -2,13 +2,13 @@
   "schema_version": 1,
   "building": "パレステュディオ本郷後楽園",
   "address": "東京都文京区本郷1丁目33-14",
-  "checked_at_utc": "2026-11-27T00:35:49+00:00",
-  "checked_at_jst": "2026-11-27T09:35+09:00",
+  "checked_at_utc": "2026-12-01T00:51:23+00:00",
+  "checked_at_jst": "2026-12-01T09:51+09:00",
   "schedule": "每周二、周五 09:10 JST",
   "overall_status": "potential_vacancy",
   "overall_label": "发现疑似空房",
   "overall_summary": "至少一个可靠来源出现明确招租迹象，请尽快核验原始页面。",
-  "new_event_count": 0,
+  "new_event_count": 1,
   "sources": [
     {
       "key": "lifull_homes",
@@ -18,7 +18,7 @@
       "status": "potential_vacancy",
       "status_label": "疑似有房",
       "detail": "无实质变化",
-      "last_success_at": "2026-11-27T00:35:49+00:00",
+      "last_success_at": "2026-12-01T00:51:23+00:00",
       "facts": {
         "amounts_yen": [
           "12,000"
@@ -59,7 +59,7 @@
       "status": "no_vacancy",
       "status_label": "无公开空房",
       "detail": "无实质变化",
-      "last_success_at": "2026-11-27T00:35:49+00:00",
+      "last_success_at": "2026-12-01T00:51:23+00:00",
       "facts": {
         "amounts_yen": [],
         "amounts_man_yen": [],
@@ -148,18 +148,18 @@
       "status": "no_vacancy",
       "status_label": "无公开空房",
       "detail": "无实质变化",
-      "last_success_at": "2026-11-27T00:35:49+00:00",
+      "last_success_at": "2026-12-01T00:51:23+00:00",
       "facts": {
         "amounts_yen": [
-          "122,000",
-          "139,000",
-          "145,000",
-          "178,000",
+          "96,000",
+          "98,000",
+          "123,000",
+          "153,000",
+          "164,000",
+          "166,000",
           "182,000",
-          "190,000",
           "196,000",
-          "263,000",
-          "375,000"
+          "320,000"
         ],
         "amounts_man_yen": [],
         "floors": [
@@ -184,29 +184,35 @@
       "mode": "secondary",
       "status": "potential_vacancy",
       "status_label": "疑似有房",
-      "detail": "无实质变化",
-      "last_success_at": "2026-11-27T00:35:49+00:00",
+      "detail": "检测到变化",
+      "last_success_at": "2026-12-01T00:51:23+00:00",
       "facts": {
-        "amounts_yen": [
-          "5,000",
-          "107,000"
-        ],
+        "amounts_yen": [],
         "amounts_man_yen": [],
         "floors": [
+          "1",
           "2",
+          "3",
           "4",
+          "5",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
           "12"
         ],
         "areas_sqm": [
-          "20.40"
+          "20.40",
+          "20.47",
+          "20.49",
+          "21.82"
         ],
         "layouts": [
           "1K"
         ],
         "vacancy_counts": [],
-        "dates": [
-          "2025/12/16"
-        ],
+        "dates": [],
         "negative_phrases": [],
         "positive_pattern_count": 1
       }
@@ -224,6 +230,44 @@
     }
   ],
   "events": [
+    {
+      "occurred_at": "2026-12-01T09:51+09:00",
+      "type": "疑似有房",
+      "source": "Bestex",
+      "status": "potential_vacancy",
+      "summary": "页面的空室、楼层或租金字段发生了实质变化，请核验是否为新房源。",
+      "url": "https://www.bestexnet.co.jp/rent/bukken_3246.html",
+      "facts": {
+        "amounts_yen": [],
+        "amounts_man_yen": [],
+        "floors": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "areas_sqm": [
+          "20.40",
+          "20.47",
+          "20.49",
+          "21.82"
+        ],
+        "layouts": [
+          "1K"
+        ],
+        "vacancy_counts": [],
+        "dates": [],
+        "negative_phrases": [],
+        "positive_pattern_count": 1
+      }
+    },
     {
       "occurred_at": "2026-11-24T09:33+09:00",
       "type": "疑似有房",
