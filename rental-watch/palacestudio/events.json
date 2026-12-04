@@ -1,5 +1,44 @@
 [
   {
+    "occurred_at": "2026-12-04T09:58+09:00",
+    "type": "已下架或恢复无房",
+    "source": "LIFULL HOME'S",
+    "status": "no_vacancy",
+    "summary": "此前房源迹象已消失，页面恢复为无空房。",
+    "url": "https://www.homes.co.jp/archive/b-29244695/",
+    "facts": {
+      "amounts_yen": [],
+      "amounts_man_yen": [
+        "9.3",
+        "9.4",
+        "10.7",
+        "10.8"
+      ],
+      "floors": [
+        "10",
+        "11",
+        "12"
+      ],
+      "areas_sqm": [
+        "20.4",
+        "20.47",
+        "20.49"
+      ],
+      "layouts": [
+        "1K"
+      ],
+      "vacancy_counts": [
+        "0"
+      ],
+      "dates": [],
+      "negative_phrases": [
+        "募集中 0 件",
+        "募集中0件"
+      ],
+      "positive_pattern_count": 0
+    }
+  },
+  {
     "occurred_at": "2026-12-01T09:51+09:00",
     "type": "疑似有房",
     "source": "Bestex",

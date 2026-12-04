@@ -2,12 +2,12 @@
   "schema_version": 1,
   "building": "パレステュディオ本郷後楽園",
   "address": "東京都文京区本郷1丁目33-14",
-  "checked_at_utc": "2026-12-01T00:51:23+00:00",
-  "checked_at_jst": "2026-12-01T09:51+09:00",
+  "checked_at_utc": "2026-12-04T00:58:19+00:00",
+  "checked_at_jst": "2026-12-04T09:58+09:00",
   "schedule": "每周二、周五 09:10 JST",
-  "overall_status": "potential_vacancy",
-  "overall_label": "发现疑似空房",
-  "overall_summary": "至少一个可靠来源出现明确招租迹象，请尽快核验原始页面。",
+  "overall_status": "no_vacancy",
+  "overall_label": "暂无确认空房",
+  "overall_summary": "本次检查未发现可靠来源正在公开募集房间。",
   "new_event_count": 1,
   "sources": [
     {
@@ -15,22 +15,19 @@
       "name": "LIFULL HOME'S",
       "url": "https://www.homes.co.jp/archive/b-29244695/",
       "mode": "reliable",
-      "status": "potential_vacancy",
-      "status_label": "疑似有房",
-      "detail": "无实质变化",
-      "last_success_at": "2026-12-01T00:51:23+00:00",
+      "status": "no_vacancy",
+      "status_label": "无公开空房",
+      "detail": "检测到变化",
+      "last_success_at": "2026-12-04T00:58:19+00:00",
       "facts": {
-        "amounts_yen": [
-          "12,000"
-        ],
+        "amounts_yen": [],
         "amounts_man_yen": [
           "9.3",
           "9.4",
-          "10",
+          "10.7",
           "10.8"
         ],
         "floors": [
-          "8",
           "10",
           "11",
           "12"
@@ -44,11 +41,14 @@
           "1K"
         ],
         "vacancy_counts": [
-          "1"
+          "0"
         ],
         "dates": [],
-        "negative_phrases": [],
-        "positive_pattern_count": 1
+        "negative_phrases": [
+          "募集中 0 件",
+          "募集中0件"
+        ],
+        "positive_pattern_count": 0
       }
     },
     {
@@ -59,7 +59,7 @@
       "status": "no_vacancy",
       "status_label": "无公开空房",
       "detail": "无实质变化",
-      "last_success_at": "2026-12-01T00:51:23+00:00",
+      "last_success_at": "2026-12-04T00:58:19+00:00",
       "facts": {
         "amounts_yen": [],
         "amounts_man_yen": [],
@@ -145,9 +145,9 @@
       "name": "Royal Community",
       "url": "https://www.royal-community.co.jp/build-7824210/",
       "mode": "reliable",
-      "status": "no_vacancy",
-      "status_label": "无公开空房",
-      "detail": "无实质变化",
+      "status": "error",
+      "status_label": "获取失败",
+      "detail": "URL error: [Errno 111] Connection refused；保留上次成功判定",
       "last_success_at": "2026-12-01T00:51:23+00:00",
       "facts": {
         "amounts_yen": [
@@ -184,8 +184,8 @@
       "mode": "secondary",
       "status": "potential_vacancy",
       "status_label": "疑似有房",
-      "detail": "检测到变化",
-      "last_success_at": "2026-12-01T00:51:23+00:00",
+      "detail": "无实质变化",
+      "last_success_at": "2026-12-04T00:58:19+00:00",
       "facts": {
         "amounts_yen": [],
         "amounts_man_yen": [],
@@ -230,6 +230,45 @@
     }
   ],
   "events": [
+    {
+      "occurred_at": "2026-12-04T09:58+09:00",
+      "type": "已下架或恢复无房",
+      "source": "LIFULL HOME'S",
+      "status": "no_vacancy",
+      "summary": "此前房源迹象已消失，页面恢复为无空房。",
+      "url": "https://www.homes.co.jp/archive/b-29244695/",
+      "facts": {
+        "amounts_yen": [],
+        "amounts_man_yen": [
+          "9.3",
+          "9.4",
+          "10.7",
+          "10.8"
+        ],
+        "floors": [
+          "10",
+          "11",
+          "12"
+        ],
+        "areas_sqm": [
+          "20.4",
+          "20.47",
+          "20.49"
+        ],
+        "layouts": [
+          "1K"
+        ],
+        "vacancy_counts": [
+          "0"
+        ],
+        "dates": [],
+        "negative_phrases": [
+          "募集中 0 件",
+          "募集中0件"
+        ],
+        "positive_pattern_count": 0
+      }
+    },
     {
       "occurred_at": "2026-12-01T09:51+09:00",
       "type": "疑似有房",
