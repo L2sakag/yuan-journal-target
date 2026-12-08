@@ -41,9 +41,9 @@
         "positive_pattern_count": 0
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
-      "last_success_at": "2026-12-04T00:58:19+00:00",
-      "last_checked_at": "2026-12-04T00:58:19+00:00",
-      "last_event_signature": "a3718b270a96bd85855a",
+      "last_success_at": "2026-12-08T00:34:35+00:00",
+      "last_checked_at": "2026-12-08T00:34:35+00:00",
+      "last_event_signature": null,
       "error": null,
       "error_streak": 0
     },
@@ -77,8 +77,8 @@
         "positive_pattern_count": 0
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
-      "last_success_at": "2026-12-04T00:58:19+00:00",
-      "last_checked_at": "2026-12-04T00:58:19+00:00",
+      "last_success_at": "2026-12-08T00:34:35+00:00",
+      "last_checked_at": "2026-12-08T00:34:35+00:00",
       "last_event_signature": null,
       "error": null,
       "error_streak": 0
@@ -137,10 +137,10 @@
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
       "last_success_at": "2026-11-06T00:35:09+00:00",
-      "last_checked_at": "2026-12-04T00:58:19+00:00",
+      "last_checked_at": "2026-12-08T00:34:35+00:00",
       "last_event_signature": null,
       "error": "HTTP 429",
-      "error_streak": 8
+      "error_streak": 9
     },
     "royal_community": {
       "name": "Royal Community",
@@ -150,14 +150,13 @@
       "signature": "a3718b270a96bd85855a",
       "facts": {
         "amounts_yen": [
-          "96,000",
-          "98,000",
-          "123,000",
-          "153,000",
-          "164,000",
-          "166,000",
+          "117,000",
+          "139,000",
+          "178,000",
           "182,000",
+          "190,000",
           "196,000",
+          "263,000",
           "320,000"
         ],
         "amounts_man_yen": [],
@@ -176,11 +175,11 @@
         "positive_pattern_count": 1
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
-      "last_success_at": "2026-12-01T00:51:23+00:00",
-      "last_checked_at": "2026-12-04T00:58:19+00:00",
+      "last_success_at": "2026-12-08T00:34:35+00:00",
+      "last_checked_at": "2026-12-08T00:34:35+00:00",
       "last_event_signature": null,
-      "error": "URL error: [Errno 111] Connection refused",
-      "error_streak": 1
+      "error": null,
+      "error_streak": 0
     },
     "bestex": {
       "name": "Bestex",
@@ -219,8 +218,8 @@
         "positive_pattern_count": 1
       },
       "first_observed_at": "2026-08-27T12:38:16+00:00",
-      "last_success_at": "2026-12-04T00:58:19+00:00",
-      "last_checked_at": "2026-12-04T00:58:19+00:00",
+      "last_success_at": "2026-12-08T00:34:35+00:00",
+      "last_checked_at": "2026-12-08T00:34:35+00:00",
       "last_event_signature": "7bafe73c83ed43bcc13c",
       "error": null,
       "error_streak": 0
@@ -230,8 +229,8 @@
       "url": "https://airdoor.jp/building/29924",
       "mode": "secondary",
       "error": "HTTP 403",
-      "error_streak": 30,
-      "last_checked_at": "2026-12-04T00:58:19+00:00"
+      "error_streak": 31,
+      "last_checked_at": "2026-12-08T00:34:35+00:00"
     }
   }
 }
