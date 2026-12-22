@@ -2,8 +2,8 @@
   "schema_version": 1,
   "building": "パレステュディオ本郷後楽園",
   "address": "東京都文京区本郷1丁目33-14",
-  "checked_at_utc": "2026-12-18T00:31:16+00:00",
-  "checked_at_jst": "2026-12-18T09:31+09:00",
+  "checked_at_utc": "2026-12-22T00:31:51+00:00",
+  "checked_at_jst": "2026-12-22T09:31+09:00",
   "schedule": "每周二、周五 09:10 JST",
   "overall_status": "no_vacancy",
   "overall_label": "暂无确认空房",
@@ -18,7 +18,7 @@
       "status": "no_vacancy",
       "status_label": "无公开空房",
       "detail": "无实质变化",
-      "last_success_at": "2026-12-18T00:31:16+00:00",
+      "last_success_at": "2026-12-22T00:31:51+00:00",
       "facts": {
         "amounts_yen": [],
         "amounts_man_yen": [
@@ -60,7 +60,7 @@
       "status": "no_vacancy",
       "status_label": "无公开空房",
       "detail": "无实质变化",
-      "last_success_at": "2026-12-18T00:31:16+00:00",
+      "last_success_at": "2026-12-22T00:31:51+00:00",
       "facts": {
         "amounts_yen": [],
         "amounts_man_yen": [],
@@ -149,17 +149,17 @@
       "status": "no_vacancy",
       "status_label": "无公开空房",
       "detail": "无实质变化",
-      "last_success_at": "2026-12-18T00:31:16+00:00",
+      "last_success_at": "2026-12-22T00:31:51+00:00",
       "facts": {
         "amounts_yen": [
-          "120,000",
-          "155,000",
-          "161,000",
+          "75,000",
+          "130,000",
+          "154,000",
           "190,000",
+          "195,000",
           "196,000",
-          "214,000",
           "320,000",
-          "430,000"
+          "600,000"
         ],
         "amounts_man_yen": [],
         "floors": [
@@ -185,7 +185,7 @@
       "status": "potential_vacancy",
       "status_label": "疑似有房",
       "detail": "无实质变化",
-      "last_success_at": "2026-12-18T00:31:16+00:00",
+      "last_success_at": "2026-12-22T00:31:51+00:00",
       "facts": {
         "amounts_yen": [],
         "amounts_man_yen": [],
