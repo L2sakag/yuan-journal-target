@@ -2,8 +2,8 @@
   "schema_version": 1,
   "building": "パレステュディオ本郷後楽園",
   "address": "東京都文京区本郷1丁目33-14",
-  "checked_at_utc": "2026-12-22T00:31:51+00:00",
-  "checked_at_jst": "2026-12-22T09:31+09:00",
+  "checked_at_utc": "2026-12-25T00:32:31+00:00",
+  "checked_at_jst": "2026-12-25T09:32+09:00",
   "schedule": "每周二、周五 09:10 JST",
   "overall_status": "no_vacancy",
   "overall_label": "暂无确认空房",
@@ -18,20 +18,15 @@
       "status": "no_vacancy",
       "status_label": "无公开空房",
       "detail": "无实质变化",
-      "last_success_at": "2026-12-22T00:31:51+00:00",
+      "last_success_at": "2026-12-25T00:32:31+00:00",
       "facts": {
         "amounts_yen": [],
         "amounts_man_yen": [
           "9.3",
-          "9.9",
-          "10.5",
           "10.6",
-          "10.7",
-          "11.3"
+          "10.7"
         ],
         "floors": [
-          "8",
-          "9",
           "10",
           "11",
           "12"
@@ -39,16 +34,19 @@
         "areas_sqm": [
           "20.4",
           "20.47",
-          "20.49",
-          "21.82"
+          "20.49"
         ],
         "layouts": [
-          "1K",
-          "1R"
+          "1K"
         ],
-        "vacancy_counts": [],
+        "vacancy_counts": [
+          "0"
+        ],
         "dates": [],
-        "negative_phrases": [],
+        "negative_phrases": [
+          "募集中 0 件",
+          "募集中0件"
+        ],
         "positive_pattern_count": 0
       }
     },
@@ -60,7 +58,7 @@
       "status": "no_vacancy",
       "status_label": "无公开空房",
       "detail": "无实质变化",
-      "last_success_at": "2026-12-22T00:31:51+00:00",
+      "last_success_at": "2026-12-25T00:32:31+00:00",
       "facts": {
         "amounts_yen": [],
         "amounts_man_yen": [],
@@ -149,17 +147,17 @@
       "status": "no_vacancy",
       "status_label": "无公开空房",
       "detail": "无实质变化",
-      "last_success_at": "2026-12-22T00:31:51+00:00",
+      "last_success_at": "2026-12-25T00:32:31+00:00",
       "facts": {
         "amounts_yen": [
-          "75,000",
           "130,000",
           "154,000",
           "190,000",
           "195,000",
-          "196,000",
-          "320,000",
-          "600,000"
+          "198,000",
+          "199,000",
+          "250,000",
+          "320,000"
         ],
         "amounts_man_yen": [],
         "floors": [
@@ -185,7 +183,7 @@
       "status": "potential_vacancy",
       "status_label": "疑似有房",
       "detail": "无实质变化",
-      "last_success_at": "2026-12-22T00:31:51+00:00",
+      "last_success_at": "2026-12-25T00:32:31+00:00",
       "facts": {
         "amounts_yen": [],
         "amounts_man_yen": [],
